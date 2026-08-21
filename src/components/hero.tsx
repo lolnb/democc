@@ -137,7 +137,7 @@ export function Footer() {
     >
       <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-4 md:flex-row">
         <p className="font-mono text-xs tracking-[0.2em] text-white/30 uppercase">
-          hyx demo cc · democc.com
+          democc.com
         </p>
         <p className="text-xs text-white/30">
           Minimal demo hub — more projects coming soon.
