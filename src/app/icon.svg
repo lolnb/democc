@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      g { fill: #fff; }
+    }
+  </style>
+  <g fill="#18181b">
+    <polygon points="676.8,218 554.4,218 777.6,782 900,782"/>
+    <path d="M323.2,218L100,782h124.8l45.6-118.4H504L549.6,782h124.8L451.2,218H323.2z M310.8,558.8l76.4-198.2l76.4,198.2H310.8z"/>
+  </g>
+</svg>

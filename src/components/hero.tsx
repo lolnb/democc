@@ -1,4 +1,5 @@
 import { ArrowUpRight } from "lucide-react"
+import Image from "next/image"
 
 import { ExploreButton } from "@/components/explore-button"
 import { WebGLShader } from "@/components/ui/web-gl-shader"
@@ -33,29 +34,26 @@ export function Hero() {
       <WebGLShader />
 
       <header className="fixed top-0 z-20 flex w-full items-center justify-between px-6 py-5 md:px-10">
-        <span className="font-mono text-xs tracking-[0.3em] text-white/50 uppercase">
-          democc.com
-        </span>
-        <nav className="flex items-center gap-6 text-xs text-white/40">
+        <Image
+          src="/icon.svg"
+          alt="Demo CC"
+          width={28}
+          height={28}
+          className="brightness-0 invert"
+        />
+        <nav className="text-xs text-white/40">
           <a href="#demos" className="transition-colors hover:text-white/80">
             Demos
-          </a>
-          <a href="#about" className="transition-colors hover:text-white/80">
-            About
           </a>
         </nav>
       </header>
 
       <div className="relative z-10 w-full px-4 pt-20 pb-16">
         <div className="mx-auto w-full max-w-3xl">
-          <main className="relative overflow-hidden py-12 md:py-16">
-            <h1 className="mb-3 text-center text-5xl font-extrabold tracking-tighter text-white md:text-[clamp(2.5rem,8vw,6rem)]">
-              hyx demo cc
+          <main className="@container relative overflow-hidden py-12 md:py-16">
+            <h1 className="mb-3 text-center text-[length:min(10cqi,3rem)] font-extrabold tracking-tighter whitespace-nowrap text-white md:text-[length:min(10cqi,8vw,6rem)]">
+              Demo Creative Cloud
             </h1>
-            <p className="px-6 text-center text-xs text-white/60 md:text-sm lg:text-base">
-              A minimal showcase for interactive project demos — built to ship
-              fast, look sharp, and stay out of the way.
-            </p>
 
             <div className="my-8 flex items-center justify-center gap-1.5">
               <span className="relative flex h-3 w-3 items-center justify-center">
@@ -82,19 +80,9 @@ export function DemoGrid() {
       className="relative z-10 border-t border-[#27272a] bg-black px-6 py-20 md:px-10"
     >
       <div className="mx-auto max-w-5xl">
-        <div className="mb-12 flex items-end justify-between gap-4">
-          <div>
-            <p className="mb-2 font-mono text-xs tracking-[0.25em] text-white/40 uppercase">
-              Showcase
-            </p>
-            <h2 className="text-2xl font-semibold tracking-tight text-white md:text-3xl">
-              Project Demos
-            </h2>
-          </div>
-          <p className="hidden max-w-xs text-right text-sm text-white/40 md:block">
-            Each demo runs independently — swap in your own as they ship.
-          </p>
-        </div>
+        <h2 className="mb-12 text-2xl font-semibold tracking-tight text-white md:text-3xl">
+          Project Demos
+        </h2>
 
         <div className="grid gap-4 md:grid-cols-3">
           {demos.map((demo) => (
@@ -140,7 +128,7 @@ export function Footer() {
           democc.com
         </p>
         <p className="text-xs text-white/30">
-          Minimal demo hub — more projects coming soon.
+          Copyright © 2026 Hyx. All rights reserved.
         </p>
       </div>
     </footer>

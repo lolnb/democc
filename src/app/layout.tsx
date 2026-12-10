@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: "hyx demo cc — democc.com",
+  title: "Demo CC",
   description:
     "A minimal demo showcase hub for interactive project experiments on democc.com.",
   metadataBase: new URL("https://democc.com"),
