@@ -60,7 +60,7 @@ export function Hero() {
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-green-500 opacity-75" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-green-500" />
               </span>
-              <p className="text-xs text-green-500">Live on democc.com</p>
+              <p className="text-xs text-green-500">Works by Hyx</p>
             </div>
 
             <div className="flex justify-center">

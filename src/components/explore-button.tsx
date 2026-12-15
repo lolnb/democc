@@ -11,7 +11,7 @@ export function ExploreButton() {
         document.getElementById("demos")?.scrollIntoView({ behavior: "smooth" })
       }}
     >
-      Explore Demos
+      View Demos
     </LiquidButton>
   )
 }
