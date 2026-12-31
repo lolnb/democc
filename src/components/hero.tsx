@@ -6,25 +6,40 @@ import { WebGLShader } from "@/components/ui/web-gl-shader"
 
 const demos = [
   {
-    title: "Voice Inventory",
-    description: "AI-powered voice stock management demo.",
-    href: "#",
-    image:
-      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80",
+    title: "益鲜达",
+    description: "找车、预约与出入场协同",
+    href: "https://freight.democc.com/",
+    image: "/projects/freight.webp",
   },
   {
-    title: "IoT Dashboard",
-    description: "Real-time device monitoring and analytics.",
-    href: "#",
-    image:
-      "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80",
+    title: "益云智店",
+    description: "门店订货与经营管理",
+    href: "https://mall.democc.com/",
+    image: "/projects/storemalldemo.webp",
   },
   {
-    title: "Cloud Agents",
-    description: "Autonomous workflows on edge infrastructure.",
-    href: "#",
-    image:
-      "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80",
+    title: "数字化需求探索",
+    description: "评估需求工作量与排期",
+    href: "https://yyvs.com/",
+    image: "/projects/yyvs.webp",
+  },
+  {
+    title: "爱鸭2026项目汇报",
+    description: "年度复盘与来年规划",
+    href: "https://aiya2026.democc.com/",
+    image: "/projects/aiya2026.webp",
+  },
+  {
+    title: "爱鸭系统价值测算",
+    description: "五端系统外购成本测算",
+    href: "https://aiyavalue.democc.com/",
+    image: "/projects/aiyavalue.webp",
+  },
+  {
+    title: "智能语音盘点",
+    description: "语音匹配商品与数量",
+    href: "https://pd.democc.com/",
+    image: "/projects/voice-inventory-demo.webp",
   },
 ]
 
@@ -89,6 +104,8 @@ export function DemoGrid() {
             <a
               key={demo.title}
               href={demo.href}
+              target="_blank"
+              rel="noopener noreferrer"
               className="group relative overflow-hidden border border-[#27272a] bg-[#0a0a0a] transition-colors hover:border-[#3f3f46]"
             >
               <div className="aspect-[16/10] overflow-hidden">
