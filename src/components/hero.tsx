@@ -108,11 +108,13 @@ export function DemoGrid() {
               rel="noopener noreferrer"
               className="group relative overflow-hidden border border-[#27272a] bg-[#0a0a0a] transition-colors hover:border-[#3f3f46]"
             >
-              <div className="aspect-[16/10] overflow-hidden">
-                <img
+              <div className="relative aspect-[16/10] overflow-hidden">
+                <Image
                   src={demo.image}
                   alt={demo.title}
-                  className="h-full w-full object-cover opacity-60 transition-all duration-500 group-hover:scale-105 group-hover:opacity-80"
+                  fill
+                  sizes="(width < 48rem) calc(100vw - 50px), (width < 69rem) calc((100vw - 118px) / 3), 329px"
+                  className="object-cover opacity-60 transition-all duration-500 group-hover:scale-105 group-hover:opacity-80"
                 />
               </div>
               <div className="flex items-start justify-between gap-3 p-4">
