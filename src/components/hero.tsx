@@ -48,7 +48,7 @@ export function Hero() {
     <div className="relative flex min-h-screen w-full flex-col items-center justify-center overflow-hidden bg-black">
       <WebGLShader />
 
-      <header className="fixed top-0 z-20 flex w-full items-center justify-between px-6 py-5 md:px-10">
+      <header className="absolute inset-x-0 top-0 z-20 flex items-center justify-between px-6 py-5 md:px-10">
         <Image
           src="/icon.svg"
           alt="Demo CC"
