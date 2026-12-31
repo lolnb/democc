@@ -231,8 +231,7 @@ const colorVariants: Record<
 const metalButtonVariants = (
   variant: ColorVariant = "default",
   isPressed: boolean,
-  isHovered: boolean,
-  isTouchDevice: boolean
+  isHovered: boolean
 ) => {
   const colors = colorVariants[variant]
   const transitionStyle = "all 250ms cubic-bezier(0.1, 0.4, 0.2, 1)"
@@ -248,7 +247,7 @@ const metalButtonVariants = (
         : "translateY(0) scale(1)",
       boxShadow: isPressed
         ? "0 1px 2px rgba(0, 0, 0, 0.15)"
-        : isHovered && !isTouchDevice
+        : isHovered
           ? "0 4px 12px rgba(0, 0, 0, 0.12)"
           : "0 3px 8px rgba(0, 0, 0, 0.08)",
       transition: transitionStyle,
@@ -261,8 +260,7 @@ const metalButtonVariants = (
     innerStyle: {
       transition: transitionStyle,
       transformOrigin: "center center",
-      filter:
-        isHovered && !isPressed && !isTouchDevice ? "brightness(1.05)" : "none",
+      filter: isHovered && !isPressed ? "brightness(1.05)" : "none",
     },
     button: cn(
       "relative z-10 m-[1px] rounded-md inline-flex h-11 transform-gpu cursor-pointer items-center justify-center overflow-hidden rounded-md px-6 py-2 text-sm leading-none font-semibold will-change-transform outline-none",
@@ -274,8 +272,7 @@ const metalButtonVariants = (
       transform: isPressed ? "scale(0.97)" : "scale(1)",
       transition: transitionStyle,
       transformOrigin: "center center",
-      filter:
-        isHovered && !isPressed && !isTouchDevice ? "brightness(1.02)" : "none",
+      filter: isHovered && !isPressed ? "brightness(1.02)" : "none",
     },
   }
 }
@@ -297,19 +294,9 @@ const MetalButton = React.forwardRef<HTMLButtonElement, MetalButtonProps>(
   ({ children, className, variant = "default", ...props }, ref) => {
     const [isPressed, setIsPressed] = React.useState(false)
     const [isHovered, setIsHovered] = React.useState(false)
-    const [isTouchDevice, setIsTouchDevice] = React.useState(false)
-
-    React.useEffect(() => {
-      setIsTouchDevice("ontouchstart" in window || navigator.maxTouchPoints > 0)
-    }, [])
 
     const buttonText = children || "Button"
-    const variants = metalButtonVariants(
-      variant,
-      isPressed,
-      isHovered,
-      isTouchDevice
-    )
+    const variants = metalButtonVariants(variant, isPressed, isHovered)
 
     return (
       <div className={variants.wrapper} style={variants.wrapperStyle}>
@@ -326,6 +313,7 @@ const MetalButton = React.forwardRef<HTMLButtonElement, MetalButtonProps>(
             setIsHovered(false)
           }}
           onMouseEnter={() => {
+            const isTouchDevice = "ontouchstart" in window || navigator.maxTouchPoints > 0
             if (!isTouchDevice) setIsHovered(true)
           }}
           onTouchStart={() => setIsPressed(true)}
@@ -334,7 +322,7 @@ const MetalButton = React.forwardRef<HTMLButtonElement, MetalButtonProps>(
         >
           <ShineEffect isPressed={isPressed} />
           {buttonText}
-          {isHovered && !isPressed && !isTouchDevice && (
+          {isHovered && !isPressed && (
             <div className="pointer-events-none absolute inset-0 rounded-lg bg-gradient-to-t from-transparent to-white/5" />
           )}
         </button>
