@@ -7,37 +7,37 @@ import { WebGLShader } from "@/components/ui/web-gl-shader"
 const demos = [
   {
     title: "益鲜达",
-    description: "找车、预约与出入场协同",
+    description: "找车、装车预约与出场核验",
     href: "https://freight.democc.com/",
     image: "/projects/freight.webp",
   },
   {
     title: "益云智店",
-    description: "门店订货与经营管理",
+    description: "门店订货、库存与经营管理",
     href: "https://mall.democc.com/",
     image: "/projects/storemalldemo.webp",
   },
   {
     title: "数字化需求探索",
-    description: "评估需求工作量与排期",
+    description: "评估需求工作量与实施排期",
     href: "https://yyvs.com/",
     image: "/projects/yyvs.webp",
   },
   {
     title: "爱鸭2026项目汇报",
-    description: "年度复盘与来年规划",
+    description: "复盘经营成效与系统交付，梳理下一年度规划",
     href: "https://aiya2026.democc.com/",
     image: "/projects/aiya2026.webp",
   },
   {
     title: "爱鸭系统价值测算",
-    description: "五端系统外购成本测算",
+    description: "测算五端系统年度外购费用与首年落地投入",
     href: "https://aiyavalue.democc.com/",
     image: "/projects/aiyavalue.webp",
   },
   {
     title: "智能语音盘点",
-    description: "语音匹配商品与数量",
+    description: "语音智能匹配商品并录入盘点数据",
     href: "https://pd.democc.com/",
     image: "/projects/voice-inventory-demo.webp",
   },
@@ -116,11 +116,11 @@ export function DemoGrid() {
                 />
               </div>
               <div className="flex items-start justify-between gap-3 p-4">
-                <div>
+                <div className="min-w-0">
                   <h3 className="text-sm font-medium text-white">
                     {demo.title}
                   </h3>
-                  <p className="mt-1 text-xs text-white/40">
+                  <p className="mt-1 truncate text-xs text-white/40">
                     {demo.description}
                   </p>
                 </div>
